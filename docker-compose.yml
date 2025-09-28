@@ -1,0 +1,7 @@
+services:
+  flink:
+    image: apache/flink:1.12.0 # исправленная версия
+    command: jobmanager
+    ports:
+      - "8081:8081"
+      - "6123:6123"
